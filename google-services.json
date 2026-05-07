@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "20239469332",
+    "project_id": "student-hub-7dc70",
+    "storage_bucket": "student-hub-7dc70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20239469332:android:fe7baf3120c2ec1631d001",
+        "android_client_info": {
+          "package_name": "com.gayatri.student.hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8ZmrNb-n7mC2f373YLOe38HK1jMgke-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
